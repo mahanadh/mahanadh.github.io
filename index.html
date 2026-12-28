@@ -1,543 +1,208 @@
-<!DOCTYPE html>
-<html lang="en" class="">
+<!doctype html>
+<html lang="en" data-theme="light">
 
 <head>
-    <meta https-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <meta https-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahan Adhikari – Backend Engineer (Go & React)</title>
-    <link rel="stylesheet" href="./Files/bootstrap.min.css">
-    <!-- <link rel="stylesheet" href="./Files/all.css" > -->
-    <link href="./Files/tailwind.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./Files/scale.css">
-    <link rel="stylesheet" href="./Files/animate.min.css">
-    <link rel="stylesheet" href="./Files/style.css">
-    <script src="https://code.jquery.com/jquery-1.9.1.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-        img.emoji {
-            width: 1em;
-            pointer-events: none;
-            display: inline-block;
-        }
-
-        /* Importing fonts from Google */
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Kalam&display=swap');
-
-
-
-        /* Socials */
-
-        .fa {
-            padding: 23px;
-            font-size: 30px;
-            width: 74px;
-            text-align: center;
-            text-decoration: none;
-            margin: 5px 2px;
-            border-radius: 50%;
-        }
-
-        .fa:hover {
-            opacity: 0.7;
-        }
-
-        .fa-facebook {
-            background: #3B5998;
-            color: white;
-        }
-
-        .fa-twitter {
-            background: #55ACEE;
-            color: white;
-        }
-
-        .fa-linkedin {
-            background: #007bb5;
-            color: white;
-        }
-
-        .fa-instagram {
-            background: #125688;
-            color: white;
-        }
-
-
-        /* The Modal (background) */
-        .modal {
-            display: none;
-            /* Hidden by default */
-            position: fixed;
-            /* Stay in place */
-            z-index: 1;
-            /* Sit on top */
-            padding-top: 100px;
-            /* Location of the box */
-            left: 0;
-            top: 0;
-            width: 100%;
-            /* Full width */
-            height: 100%;
-            /* Full height */
-            overflow: auto;
-            /* Enable scroll if needed */
-            background-color: rgb(0, 0, 0);
-            /* Fallback color */
-            background-color: rgba(0, 0, 0, 0.4);
-            /* Black w/ opacity */
-            color: var(--text-color);
-        }
-
-        /* Modal Content */
-        .modal-content {
-            position: relative;
-            background-color: #fefefe;
-            color: var(--text-color);
-            margin: auto;
-            padding: 0;
-            border: 1px solid #888;
-            width: 80%;
-            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-            -webkit-animation-name: animatetop;
-            -webkit-animation-duration: 0.4s;
-            animation-name: animatetop;
-            animation-duration: 0.4s
-        }
-
-        /* Add Animation */
-        @-webkit-keyframes animatetop {
-            from {
-                top: -300px;
-                opacity: 0
-            }
-
-            to {
-                top: 0;
-                opacity: 1
-            }
-        }
-
-        @keyframes animatetop {
-            from {
-                top: -300px;
-                opacity: 0
-            }
-
-            to {
-                top: 0;
-                opacity: 1
-            }
-        }
-
-        /* The Close Button */
-        .close {
-            color: rgb(0, 0, 0);
-            float: right;
-            font-size: 35px;
-            font-weight: bold;
-        }
-
-        .close:hover,
-        .close:focus {
-            color: rgb(164, 114, 114);
-            text-decoration: none;
-            cursor: pointer;
-        }
-
-        .modal-header {
-            padding: 2px 16px;
-            background-color: #5cb85c;
-            color: white;
-        }
-
-        .modal-body {
-            padding: 2px 16px;
-            color: var(--text-color);
-        }
-
-        .modal-footer {
-            padding: 2px 16px;
-            background-color: #5cb85c;
-            color: white;
-        }
-
-        .navbarButton {
-            background-color: rgb(241, 240, 240);
-        }
-
-        .fa.fa-square {
-            padding: 0;
-            font-size: 15px;
-            position: relative;
-            display: inline;
-        }
-
-        .navbarButton {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .fa.fa-envelope {
-            padding: 22px;
-            width: 45px;
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f6">
+    <meta name="description"
+        content="Mahan Adhikari is a senior software engineer building reliable Go services, event-driven AWS platforms, and thoughtful AI integrations.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mahan Adhikari — Senior Software Engineer">
+    <meta property="og:description"
+        content="Building the dependable systems behind meaningful work. Go, AWS, distributed systems, and practical AI.">
+    <meta property="og:image" content="https://mahanadhikari.com.np/Files/mahan1.png">
+    <link rel="canonical" href="https://mahanadhikari.com.np/">
+    <link rel="icon" href="./Files/favicon.png" type="image/png">
+    <link rel="stylesheet" href="./Files/portfolio.css">
+    <title>Mahan Adhikari — Senior Software Engineer</title>
 </head>
 
-<body class="animate__animated animate__fadeIn js">
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav shell" aria-label="Main navigation">
+            <a class="wordmark" href="#top" aria-label="Mahan Adhikari, home">Mahan Adhikari</a>
+            <div class="nav-links">
+                <a href="#work">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="nav-actions">
+                <a class="nav-contact" href="mailto:mahan.adhikari121@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+                <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
 
-    <div class="navbar padding mt-1 rounded-xl">
-        <a href="https://mahanadh.github.io/" class="navbar-brand navbar-brand-text"><img id="navbarImage"
-                draggable="false" src="./Files/mahanlogo.png" alt="IMG" width="45"></a>
-
-        <a href="https://medium.com/@mahanAdhikari/" target="_blank">
-            <div class="card rounded-xl h-full">
-                <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                    <p class="normalText opacity-80">My Blogs</p>
+    <main id="main">
+        <section class="hero shell" id="top" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Senior software engineer <span class="eyebrow-divider">·</span> Kathmandu, Nepal</p>
+                <h1 id="hero-title">Hi, I’m Mahan.</h1>
+                <p class="hero-summary">I build Go services and AWS platforms for data labelling and workforce operations. Most of my work is about making complex systems reliable in production.</p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#work">View experience <span aria-hidden="true">↓</span></a>
+                    <a class="button button-outline" href="./Files/Mahan_Adhikari_CV.pdf" target="_blank" rel="noopener">Download CV <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="hero-footnote">
+                    <span>Based in Kathmandu · UTC+5:45 · Remote</span>
                 </div>
             </div>
-        </a>
-        <button id="btn" class="navbarButton switchModeButton"><i class="fa fa-square"></i></button>
-    </div>
-    </div>
-
-    <section id="head">
-        <div class="padding section">
-            <div class="sectionGrid">
-                <div class="sectionGridItem">
-                    <p class="blackText">I’m <span class="coloredTextAnimation">Mahan</span>. Backend Engineer
-                        specializing in Go, React & AI microservices</p>
-                    &nbsp;&nbsp;
-                    <p class="boldText opacity-90" id="weatherText"><span id="weather"><span class="text-capitalize">Few
-                                Clouds of 19°C in Kathmandu, NP</span></span>
-                    </p>
-                    <br>
-                    <button id="myBtn" class="bigButton normalText rounded-xl opacity-90">More About Me</button>
+            <div class="hero-visual">
+                <div class="portrait-frame">
+                    <img class="portrait" src="./Files/mahan1.png" alt="Portrait of Mahan Adhikari" width="650" height="780">
                 </div>
-                <div class="sectionGridItem sectionGridItemRight">
-                    <center>
-                        <img draggable="false" id="headAvatar" src="./Files/mahan1.png" alt="IMG" class="rounded-full">
-                    </center>
-                </div>
+                <div class="portrait-caption">Mahan Adhikari · Kathmandu, Nepal</div>
             </div>
-        </div>
-    </section>
+        </section>
 
+        <section class="proof-strip" aria-label="Career highlights">
+            <div class="proof-inner shell">
+                <div class="proof-intro">A few numbers from<br>my current work.</div>
+                <div class="proof-stat"><strong>15<span>k</span></strong><span>remote workers<br>on platform</span></div>
+                <div class="proof-stat"><strong>100<span>+</span></strong><span>clients served<br>by labelling platform</span></div>
+                <div class="proof-stat"><strong>20<span>+</span></strong><span>Go services, plus<br>100+ Lambda functions</span></div>
+                <div class="proof-note">CloudFactory<br>platforms</div>
+            </div>
+        </section>
 
-    <div class="modal" id="myModal" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
-            <div class="modal-content rounded-xl">
-                <div class="modal-body">
-                    <p class="thinText sectionTopRightText sectionTopRightTextModal rounded-xl p-2 opacity-80"><span
-                            class="close">&times;</span></p>
-                    <div id="inModal" class="p-3 mt-1 mb-1 space-x-2">
-                        <center>
-                            <div id="aboutMeModalAvatarContainer">
-                                <img draggable="false" id="aboutMeModalAvatar" class="rounded-full"
-                                    src="./Files/niceAvatar.png" alt="IMG" width="140" height="140">
-                            </div>
-                            <p class="boldText opacity-90 mt-4">Mahan Adhikari</p>
-                        </center>
-                        <p class="normalText opacity-80 mt-4">Hi! I am Mahan Adhikari.</p>
-                        <p class="normalText opacity-80 mt-4">I’m a backend-focused engineer specializing in Go and
-                            React, building AI‑integrated, event‑driven microservices on AWS and Kubernetes. My recent
-                            work centers on high‑throughput systems, resilient architectures, and observability to
-                            support millions of requests at scale.</p>
-                        <p class="normalText opacity-80 mt-4">At CloudFactory, I’ve led initiatives to design and
-                            implement microservices, define API contracts, and improve performance through profiling,
-                            caching, and asynchronous workflows. I also establish testing standards across teams,
-                            leveraging Cypress and JavaScript for robust end‑to‑end automation.</p>
-                        <p class="normalText opacity-80 mt-4">I care about clean interfaces, strong CI/CD, and
-                            measurable reliability. I’m actively exploring AI integration patterns (LLM‑assisted
-                            workflows, embeddings, and inference services) to augment backend capabilities safely and
-                            efficiently.</p>
-                        <p class="normalText opacity-80 mt-4">If you’re interested in collaborating on scalable, modern
-                            backend systems or AI‑powered services, feel free to reach out.</p>
+        <section class="section shell work-section" id="work" aria-labelledby="work-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span class="section-number">01</span> Experience</p>
+                    <h2 id="work-title">The work I’ve<br>been doing.</h2>
+                </div>
+                <p class="section-lede">Since 2021, I’ve been building Go services for CloudFactory’s data-labelling and workforce platforms. Here are a few parts of that work.</p>
+            </div>
 
+            <article class="feature-card">
+                <div class="feature-topline"><span>CLOUDFACTORY</span><span>2021 — PRESENT</span></div>
+                <div class="feature-content">
+                    <div class="feature-copy">
+                        <p class="feature-company">CloudFactory <span>·</span> Software Engineer (Feb 2021—Jul 2023), Senior Software Engineer (Jul 2023—present)</p>
+                        <h3>Go services for two platforms.</h3>
+                        <p>I build Go services across two production platforms: a configurable data-labelling product for 100+ clients, and a serverless workforce platform coordinating onboarding, task distribution, work claiming, and payouts for around 15,000 people.</p>
+                        <a class="text-link" href="https://www.cloudfactory.com/" target="_blank" rel="noopener">About CloudFactory <span aria-hidden="true">↗</span></a>
                     </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // Get the modal
-        var modal = document.getElementById("myModal");
-
-        // Get the button that opens the modal
-        var btn = document.getElementById("myBtn");
-
-        // Get the <span> element that closes the modal
-        var span = document.getElementsByClassName("close")[0];
-
-        // When the user clicks the button, open the modal 
-        btn.onclick = function () {
-            modal.style.display = "block";
-        }
-
-        // When the user clicks on <span> (x), close the modal
-        span.onclick = function () {
-            modal.style.display = "none";
-        }
-
-        // When the user clicks anywhere outside of the modal, close it
-        window.onclick = function (event) {
-            if (event.target == modal) {
-                modal.style.display = "none";
-            }
-        }
-    </script>
-
-
-    <section id="activities">
-        <div class="padding section">
-            <p class="boldText opacity-90">Socials</p>
-            <div id="activitiesGrid" class="mt-3">
-                <div class="grid grid-cols-1 gap-3 sm:gird-cols-1 md:grid-cols-5">
-                    <a href="https://instagram.com/mahan_adh" target="_blank" class="fa fa-instagram"></a>
-                    <a href="https://twitter.com/mahan_adh" target="_blank" class="fa fa-twitter"></a>
-                    <a href="https://www.facebook.com/mahan.adhikari/" target="_blank" class="fa fa-facebook"></a>
-                    <a href="https://www.linkedin.com/in/mahan-adhikari-6406ba15a/" target="_blank"
-                        class="fa fa-linkedin"></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="works">
-        <div class="padding section">
-            <p class="boldText opacity-90">Experience</p>
-            <div id="worksGrid" class="mt-3">
-                <div class="grid grid-cols-1 gap-3 sm:gird-cols-1 md:grid-cols-2">
-                    <a href="https://www.cloudfactory.com/" target="_blank">
-                        <div class="card rounded-xl h-full">
-                            <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                                <img draggable="false" src="./Files/cloudfactory.png" alt="IMG" class="rounded-xl"
-                                    width="50" height="50">
-                                <p class="normalText ml-3 opacity-90">CloudFactory</p>
-                                <p class="thinText sectionTopRightText rounded-xl p-2 opacity-80">2 years and counting
-                                </p>
-                            </div>
-                            <div class="smallText p-3 cardNoMT opacity-80">Senior Software Engineer &nbsp; &nbsp; [July
-                                2023 to Current] </div>
-                            <div class="smallText p-3 cardNoMT opacity-80">Software Engineer &nbsp; &nbsp; &nbsp; &nbsp;
-                                &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Feb 2021 to July 2023] </div>
+                    <div class="platform-summary">
+                        <div class="platform-fact">
+                            <span>DATA-LABELLING PLATFORM</span>
+                            <strong>100+ clients</strong>
+                            <p>Data ingestion, multi-stage workflows, annotation, review, quality checks, exports, and webhooks.</p>
                         </div>
-                    </a>
-                    <a href="https://www.deerwalk.com/" target="_blank">
-                        <div class="card rounded-xl h-full">
-                            <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                                <img draggable="false" src="./Files/deerwalk.png" alt="IMG" class="rounded-xl"
-                                    width="50" height="50">
-                                <p class="normalText ml-3 opacity-90">Cedar Gate Technologies(previously known as
-                                    Deerwalk Inc)</p>
-                                <p class="thinText sectionTopRightText rounded-xl p-2 opacity-80">2 years 1 months
-                                    &nbsp;•&nbsp;</p>
-                            </div>
-                            <div class="smallText p-3 cardNoMT opacity-80">Associate Software Engineer &nbsp; &nbsp;
-                                [Dec 2018 to Feb 2021]</div>
+                        <div class="platform-fact">
+                            <span>SERVERLESS WORKFORCE PLATFORM</span>
+                            <strong>20+ services · 100+ Lambda functions</strong>
+                            <p>Onboarding, task distribution, work claiming, and payouts for about 15,000 remote workers.</p>
                         </div>
+                    </div>
+                </div>
+                <div class="feature-tags"><span>Go</span><span>AWS Lambda</span><span>SQS / SNS</span><span>EventBridge</span><span>DynamoDB</span><span>Observability</span></div>
+            </article>
+
+            <div class="work-grid">
+                <article class="work-card">
+                    <div class="card-kicker"><span>BROWSER EXTENSION FEATURE</span></div>
+                    <h3>Gemini Flash in the browser.</h3>
+                    <p>Shipped a Gemini Flash capability in a Chromium extension that reads news articles and locates where a story originated — bringing AI into an existing human-centred product flow.</p>
+                    <div class="mini-tags"><span>Gemini Flash</span><span>Human-in-the-loop</span><span>Browser extension</span></div>
+                </article>
+                <article class="work-card">
+                    <div class="card-kicker"><span>TESTING &amp; QUALITY</span></div>
+                    <h3>Testing across the stack.</h3>
+                    <p>Built annotation validation and quality checks, plus Cypress and Cucumber end-to-end suites with hundreds of tests in CI and on a daily schedule. Added K6 and JMeter load testing for production-minded releases.</p>
+                    <div class="mini-tags"><span>Cypress</span><span>Cucumber</span><span>K6 / JMeter</span></div>
+                </article>
+            </div>
+
+            <article class="previous-role">
+                <div class="previous-mark" aria-hidden="true"><span>CG</span></div>
+                <div class="previous-copy"><p class="eyebrow">BEFORE CLOUDFACTORY <span>·</span> MAY 2020 — FEB 2021</p><h3>Associate Software Engineer <span>at Cedar Gate Technologies</span></h3><p>Built backend services and SQL APIs for a US healthcare analytics platform, and deployed and monitored AWS-hosted applications.</p></div>
+                <a class="text-link previous-link" href="https://www.cedargate.com/" target="_blank" rel="noopener">Company <span aria-hidden="true">↗</span></a>
+            </article>
+            <p class="internship-note">My first production software role was as a Software Engineering Intern at Cedar Gate, from Dec 2018 to May 2020.</p>
+        </section>
+
+        <section class="section shell about-section" id="about" aria-labelledby="about-title">
+            <div class="about-top">
+                <div>
+                    <p class="eyebrow"><span class="section-number">02</span> About</p>
+                    <h2 id="about-title">A bit about<br>my background.</h2>
+                </div>
+                <div class="about-copy">
+                    <p>I’m a senior software engineer with 7+ years in software, mostly working in Go on AWS. Before CloudFactory, I built backend services and SQL APIs for a US healthcare analytics platform at Cedar Gate Technologies.</p>
+                    <p>I’m based in Kathmandu, Nepal, and work comfortably with teams across EU, APAC, and US-overlap hours. I speak Nepali, English, and Hindi.</p>
+                </div>
+            </div>
+            <div class="about-details" id="skills">
+                <div class="detail-block">
+                    <p class="detail-label">THE TOOLKIT</p>
+                    <div class="toolkit"><span>Go</span><span>AWS</span><span>Distributed systems</span><span>Event-driven architecture</span><span>Python</span><span>Java</span><span>TypeScript</span><span>DynamoDB</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span><span>New Relic</span><span>Grafana</span><span>Kubernetes</span><span>Playwright</span><span>MongoDB</span></div>
+                </div>
+                <div class="detail-block credential-block">
+                    <p class="detail-label">LEARNING &amp; CREDENTIALS</p>
+                    <div class="credential"><span class="credential-check">✓</span><div><strong>AWS Certified Developer – Associate</strong><span>Certified</span></div></div>
+                    <div class="credential"><span class="credential-in-progress">↗</span><div><strong>Certified Kubernetes Application Developer</strong><span>In progress</span></div></div>
+                    <div class="credential"><span class="credential-in-progress">↗</span><div><strong>AWS Solutions Architect – Associate</strong><span>In progress</span></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="open-source-section" aria-labelledby="open-source-title">
+            <div class="shell open-source-layout">
+                <div class="open-source-intro">
+                    <p class="eyebrow"><span class="section-number">03</span> Open source &amp; education</p>
+                    <h2 id="open-source-title">Outside of<br>my day job.</h2>
+                    <p>I’ve contributed bug fixes, tests, and small cleanups to Go’s chi and Gin HTTP frameworks.</p>
+                </div>
+                <div class="contribution-list">
+                    <a class="contribution" href="https://github.com/go-chi/chi/pull/1045" target="_blank" rel="noopener">
+                        <span class="contribution-label">GO HTTP FRAMEWORK</span><strong>chi</strong><span class="contribution-desc">Bug fix &amp; test improvements</span><span class="contribution-arrow" aria-hidden="true">↗</span>
                     </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="works">
-        <div class="padding section">
-            <p class="boldText opacity-90">Education</p>
-            <div id="worksGrid" class="mt-3">
-                <div class="grid grid-cols-1 gap-3 sm:gird-cols-1 md:grid-cols-2">
-                    <a href="https://deerwalk.edu.np/DWIT/" target="_blank">
-                        <div class="card rounded-xl h-full">
-                            <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                                <img draggable="false" src="./Files/dwit.png" alt="IMG" class="rounded-xl" width="50"
-                                    height="50">
-                                <p class="normalText ml-3 opacity-90">Deerwalk Institute of Technology</p>
-                                <p class="thinText sectionTopRightText rounded-xl p-2 opacity-80">4 years </p>
-                            </div>
-                            <div class="smallText p-3 cardNoMT opacity-80">Bachelors of Science in Computer Science and
-                                IT &nbsp; &nbsp; [2015 to 2019] </div>
-                        </div>
+                    <a class="contribution" href="https://github.com/gin-gonic/gin/pull/4511" target="_blank" rel="noopener">
+                        <span class="contribution-label">GO HTTP FRAMEWORK</span><strong>Gin</strong><span class="contribution-desc">Cleanup, tests &amp; typo fixes</span><span class="contribution-arrow" aria-hidden="true">↗</span>
                     </a>
+                    <div class="education-card">
+                        <span class="contribution-label">THE FOUNDATIONS</span>
+                        <strong>B.Sc. Computer Science &amp; IT</strong>
+                        <span class="education-meta">Deerwalk Institute of Technology · Tribhuvan University · 2015—2019</span>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-
-    <div id="skillsGrid" class="mt-3">
-        <div class="grid grid-cols-2 gap-3 sm:gird-cols-2 md:grid-cols-4">
-            <a href="https://go.dev/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">Golang</p>
-                    </div>
+        <section class="contact-section shell" aria-labelledby="contact-title">
+            <div class="contact-card">
+                <div class="contact-copy">
+                    <p class="eyebrow"><span class="contact-dot"></span> Get in touch</p>
+                    <h2 id="contact-title">Have a project<br>in mind?</h2>
+                    <p>I’m happy to talk about backend systems, platform engineering, and interesting problems.</p>
+                    <a class="button button-light" href="mailto:mahan.adhikari121@gmail.com">Email me <span aria-hidden="true">↗</span></a>
                 </div>
-            </a>
-            <a href="https://react.dev/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">React</p>
-                    </div>
+                <div class="contact-aside">
+                    <span>Kathmandu, Nepal</span>
+                    <span>UTC +05:45</span>
+                    <a href="https://www.linkedin.com/in/mahan-adhikari-6406ba15a/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
                 </div>
-            </a>
-            <a href="https://javascript.com/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">JavaScript</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://kubernetes.io/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">Kubernetes</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://aws.amazon.com/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">AWS Services</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://www.docker.com/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">Docker</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://microservices.io/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">Microservices Architecture</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://openai.com/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">AI Integration</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://www.cypress.io/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">Cypress</p>
-                    </div>
-                </div>
-            </a>
-            <a href="#" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">Testing Standards</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://www.postgresql.org/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">SQL (PostgreSQL/MySQL)</p>
-                    </div>
-                </div>
-            </a>
-            <a href="https://tailwindcss.com/" target="_blank">
-                <div class="card rounded-xl h-full">
-                    <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                        <p class="normalText ml-3 opacity-80">UI (Tailwind/Bootstrap)</p>
-                    </div>
-                </div>
-            </a>
-        </div>
-    </div>
-    <!-- <svg xmlns="https://www.w3.org/2000/svg" class="flex-shrink-0 h-6 w-6 rounded-lg" viewBox="0 0 128 128">
-                                    <rect width="99.67" height="73.67" x="22.67" y="47" fill="#fff"></rect>
-                                    <path fill="#007acc" d="M1.5,63.91v62.5h125V1.41H1.5Zm100.73-5a15.56,15.56,0,0,1,7.82,4.5,20.58,20.58,0,0,1,3,4c0,.16-5.4,3.81-8.69,5.85-.12.08-.6-.44-1.13-1.23a7.09,7.09,0,0,0-5.87-3.53c-3.79-.26-6.23,1.73-6.21,5a4.58,4.58,0,0,0,.54,2.34c.83,1.73,2.38,2.76,7.24,4.86,8.95,3.85,12.78,6.39,15.16,10,2.66,4,3.25,10.46,1.45,15.24-2,5.2-6.9,8.73-13.83,9.9a38.32,38.32,0,0,1-9.52-.1,23,23,0,0,1-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34,9.34,0,0,1,1.15-.73L82,101l3.59-2.08.75,1.11a16.78,16.78,0,0,0,4.74,4.54c4,2.1,9.46,1.81,12.16-.62a5.43,5.43,0,0,0,.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48,16.48,0,0,1-3.43-6.25,25,25,0,0,1-.22-8c1.33-6.23,6-10.58,12.82-11.87A31.66,31.66,0,0,1,102.23,58.93ZM72.89,64.15l0,5.12H56.66V115.5H45.15V69.26H28.88v-5A49.19,49.19,0,0,1,29,59.09C29.08,59,39,59,51,59L72.83,59Z" data-name="original"></path>
-                                </svg> -->
-    <!-- <p class="normalText ml-3 opacity-80">Manual Testing</p> -->
-    </div>
-    </div>
-    </a>
-    <!-- <a href="https://www.docs.pact.io/" target="_blank">
-        <div class="card rounded-xl h-full">
-            <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                <!-- <svg xmlns="https://www.w3.org/2000/svg" class="flex-shrink-0 h-6 w-6 rounded-lg" viewBox="0 0 128 128">
-                                    <rect width="99.67" height="73.67" x="22.67" y="47" fill="#fff"></rect>
-                                    <path fill="#007acc" d="M1.5,63.91v62.5h125V1.41H1.5Zm100.73-5a15.56,15.56,0,0,1,7.82,4.5,20.58,20.58,0,0,1,3,4c0,.16-5.4,3.81-8.69,5.85-.12.08-.6-.44-1.13-1.23a7.09,7.09,0,0,0-5.87-3.53c-3.79-.26-6.23,1.73-6.21,5a4.58,4.58,0,0,0,.54,2.34c.83,1.73,2.38,2.76,7.24,4.86,8.95,3.85,12.78,6.39,15.16,10,2.66,4,3.25,10.46,1.45,15.24-2,5.2-6.9,8.73-13.83,9.9a38.32,38.32,0,0,1-9.52-.1,23,23,0,0,1-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34,9.34,0,0,1,1.15-.73L82,101l3.59-2.08.75,1.11a16.78,16.78,0,0,0,4.74,4.54c4,2.1,9.46,1.81,12.16-.62a5.43,5.43,0,0,0,.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48,16.48,0,0,1-3.43-6.25,25,25,0,0,1-.22-8c1.33-6.23,6-10.58,12.82-11.87A31.66,31.66,0,0,1,102.23,58.93ZM72.89,64.15l0,5.12H56.66V115.5H45.15V69.26H28.88v-5A49.19,49.19,0,0,1,29,59.09C29.08,59,39,59,51,59L72.83,59Z" data-name="original"></path>
-                                </svg> -->
-    <!-- <p class="normalText ml-3 opacity-80">Contract Testing - Pact</p>
             </div>
-        </div>
-    </a> -->
-    <!-- <a href="https://www.postman.com/" target="_blank">
-        <div class="card rounded-xl h-full">
-            <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                <!-- <svg xmlns="https://www.w3.org/2000/svg" class="flex-shrink-0 h-6 w-6 rounded-lg" viewBox="0 0 128 128">
-                                    <rect width="99.67" height="73.67" x="22.67" y="47" fill="#fff"></rect>
-                                    <path fill="#007acc" d="M1.5,63.91v62.5h125V1.41H1.5Zm100.73-5a15.56,15.56,0,0,1,7.82,4.5,20.58,20.58,0,0,1,3,4c0,.16-5.4,3.81-8.69,5.85-.12.08-.6-.44-1.13-1.23a7.09,7.09,0,0,0-5.87-3.53c-3.79-.26-6.23,1.73-6.21,5a4.58,4.58,0,0,0,.54,2.34c.83,1.73,2.38,2.76,7.24,4.86,8.95,3.85,12.78,6.39,15.16,10,2.66,4,3.25,10.46,1.45,15.24-2,5.2-6.9,8.73-13.83,9.9a38.32,38.32,0,0,1-9.52-.1,23,23,0,0,1-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34,9.34,0,0,1,1.15-.73L82,101l3.59-2.08.75,1.11a16.78,16.78,0,0,0,4.74,4.54c4,2.1,9.46,1.81,12.16-.62a5.43,5.43,0,0,0,.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48,16.48,0,0,1-3.43-6.25,25,25,0,0,1-.22-8c1.33-6.23,6-10.58,12.82-11.87A31.66,31.66,0,0,1,102.23,58.93ZM72.89,64.15l0,5.12H56.66V115.5H45.15V69.26H28.88v-5A49.19,49.19,0,0,1,29,59.09C29.08,59,39,59,51,59L72.83,59Z" data-name="original"></path>
-                                </svg> -->
-    <!-- <p class="normalText ml-3 opacity-80">API Automation - Postman</p>
-            </div>
-        </div>
-    </a> -->
-    <!-- <a href="https://go.dev/" target="_blank">
-        <div class="card rounded-xl h-full">
-            <div class="p-3 flex space-x-2 items-center overflow-hidden">
-                <!-- <svg xmlns="https://www.w3.org/2000/svg" class="flex-shrink-0 h-6 w-6 rounded-lg" viewBox="0 0 128 128">
-                                    <rect width="99.67" height="73.67" x="22.67" y="47" fill="#fff"></rect>
-                                    <path fill="#007acc" d="M1.5,63.91v62.5h125V1.41H1.5Zm100.73-5a15.56,15.56,0,0,1,7.82,4.5,20.58,20.58,0,0,1,3,4c0,.16-5.4,3.81-8.69,5.85-.12.08-.6-.44-1.13-1.23a7.09,7.09,0,0,0-5.87-3.53c-3.79-.26-6.23,1.73-6.21,5a4.58,4.58,0,0,0,.54,2.34c.83,1.73,2.38,2.76,7.24,4.86,8.95,3.85,12.78,6.39,15.16,10,2.66,4,3.25,10.46,1.45,15.24-2,5.2-6.9,8.73-13.83,9.9a38.32,38.32,0,0,1-9.52-.1,23,23,0,0,1-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34,9.34,0,0,1,1.15-.73L82,101l3.59-2.08.75,1.11a16.78,16.78,0,0,0,4.74,4.54c4,2.1,9.46,1.81,12.16-.62a5.43,5.43,0,0,0,.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48,16.48,0,0,1-3.43-6.25,25,25,0,0,1-.22-8c1.33-6.23,6-10.58,12.82-11.87A31.66,31.66,0,0,1,102.23,58.93ZM72.89,64.15l0,5.12H56.66V115.5H45.15V69.26H28.88v-5A49.19,49.19,0,0,1,29,59.09C29.08,59,39,59,51,59L72.83,59Z" data-name="original"></path>
-                                </svg> -->
-    <!-- <p class="normalText ml-3 opacity-80">GoLang</p>
-            </div>
-        </div>
-    </a> -->
-    </div>
-    </div>
-    </div>
-    </section>
+        </section>
+    </main>
 
-    <section id="footer">
-        <div class="footer section padding">
-            <div class="footerLeft">
-                <span class="normalText textCard rounded-xl mr-1 opacity-80">version 1.0</span>
-                <span class="normalText opacity-80">&copy; Property of Mahan Adhikari</span>
-            </div>
-            <div class="footerRight">
-                <span class="normalText textCard rounded-xl mr-1 opacity-80">
-                    <button><a href="mailto:mahan2054@gmail.com"><i class="fa fa-envelope"
-                                style="font-size: large;"></i>Contact Me</a></button>
-                </span>
-            </div>
-        </div>
-    </section>
-
-    <style>
-        .arrow {
-            border: solid black;
-            border-width: 0 3px 3px 0;
-            display: inline-block;
-            padding: 3px;
-        }
-
-        .up {
-            transform: rotate(-135deg);
-            -webkit-transform: rotate(-135deg);
-        }
-    </style>
-
-    <button onclick="topFunction()" id="goTop" class="normalText transition-shadow  opacity-90" style="display: none;">
-        <i class="arrow up"></i>
-    </button>
-
-    <script src="./Files/goTop.js"></script>
-    <script src="./Files/darkMode.js"></script>
-
+    <footer class="site-footer shell">
+        <a class="wordmark footer-wordmark" href="#top" aria-label="Back to top">Mahan Adhikari</a>
+        <p>Kathmandu, Nepal · UTC+5:45 <span>© <span id="current-year">2026</span> Mahan Adhikari</span></p>
+        <a href="./Files/Mahan_Adhikari_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script src="./Files/portfolio.js" defer></script>
 </body>
 
 </html>
