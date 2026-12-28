@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#faf9f6">
+    <meta name="theme-color" content="#f5f3ed">
     <meta name="description"
         content="Mahan Adhikari is a senior software engineer building reliable Go services, event-driven AWS platforms, and thoughtful AI integrations.">
     <meta property="og:type" content="website">
@@ -14,7 +14,7 @@
     <meta property="og:image" content="https://mahanadhikari.com.np/Files/mahan1.png">
     <link rel="canonical" href="https://mahanadhikari.com.np/">
     <link rel="icon" href="./Files/favicon.png" type="image/png">
-    <link rel="stylesheet" href="./Files/portfolio.css">
+    <link rel="stylesheet" href="./Files/portfolio.css?v=3">
     <title>Mahan Adhikari — Senior Software Engineer</title>
 </head>
 
@@ -47,7 +47,7 @@
         <section class="hero shell" id="top" aria-labelledby="hero-title">
             <div class="hero-copy">
                 <p class="eyebrow">Senior software engineer <span class="eyebrow-divider">·</span> Kathmandu, Nepal</p>
-                <h1 id="hero-title">Hi, I’m Mahan.</h1>
+                <h1 id="hero-title">Hi, I’m Mahan.<br><span>I build backend systems.</span></h1>
                 <p class="hero-summary">I build Go services and AWS platforms for data labelling and workforce operations. Most of my work is about making complex systems reliable in production.</p>
                 <div class="hero-actions">
                     <a class="button button-dark" href="#work">View experience <span aria-hidden="true">↓</span></a>
@@ -57,17 +57,64 @@
                     <span>Based in Kathmandu · UTC+5:45 · Remote</span>
                 </div>
             </div>
-            <div class="hero-visual">
-                <div class="portrait-frame">
-                    <img class="portrait" src="./Files/mahan1.png" alt="Portrait of Mahan Adhikari" width="650" height="780">
+            <div class="hero-visual" aria-hidden="true">
+                <div class="system-art">
+                    <div class="art-top"><span>MA / SYSTEMS</span><span>DESIGN → PRODUCTION</span></div>
+                    <svg class="system-svg" viewBox="0 0 560 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="top-layer" x1="120" y1="108" x2="412" y2="255" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#D2E0FF"/>
+                                <stop offset="1" stop-color="#7CA6FF"/>
+                            </linearGradient>
+                            <linearGradient id="middle-layer" x1="115" y1="192" x2="420" y2="330" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#79A1FF"/>
+                                <stop offset="1" stop-color="#4269D4"/>
+                            </linearGradient>
+                            <linearGradient id="bottom-layer" x1="119" y1="255" x2="422" y2="376" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#4569C7"/>
+                                <stop offset="1" stop-color="#223B83"/>
+                            </linearGradient>
+                        </defs>
+                        <g stroke="#7186B0" stroke-opacity=".22" stroke-width="1">
+                            <path d="M22 248 277 101 538 251M22 287 277 140 538 290M22 326 277 179 538 329M22 365 277 218 538 368"/>
+                            <path d="M20 249 280 399M88 210 348 360M156 171 416 321M224 132 484 282M292 109 540 252"/>
+                        </g>
+                        <g stroke="#9BB9FF" stroke-opacity=".48" stroke-dasharray="3 7">
+                            <path d="M128 171v97M280 83v96M432 171v97M280 258v98"/>
+                        </g>
+                        <g stroke="#101C34" stroke-width="2" stroke-linejoin="round">
+                            <path d="m128 264 152-88 152 88v22L280 374 128 286z" fill="#192C5B"/>
+                            <path d="m128 264 152-88 152 88-152 88z" fill="url(#bottom-layer)"/>
+                            <path d="m128 198 152-88 152 88v22l-152 88-152-88z" fill="#28489C"/>
+                            <path d="m128 198 152-88 152 88-152 88z" fill="url(#middle-layer)"/>
+                            <path d="m128 132 152-88 152 88v22l-152 88-152-88z" fill="#567FD6"/>
+                            <path d="m128 132 152-88 152 88-152 88z" fill="url(#top-layer)"/>
+                        </g>
+                        <g stroke="#E8F0FF" stroke-opacity=".72" stroke-width="1.5">
+                            <path d="m176 132 104-60 104 60-104 60z"/>
+                            <path d="m206 132 74-43 74 43-74 43z"/>
+                            <path d="m236 132 44-25 44 25-44 25z"/>
+                        </g>
+                        <g fill="#E9F1FF" stroke="#1D3268" stroke-width="2">
+                            <circle cx="128" cy="132" r="5"/><circle cx="432" cy="132" r="5"/>
+                            <circle cx="280" cy="44" r="5"/><circle cx="280" cy="220" r="5"/>
+                        </g>
+                        <g fill="#F9C48D">
+                            <circle cx="280" cy="132" r="7"/><circle cx="128" cy="198" r="4"/>
+                            <circle cx="432" cy="264" r="4"/><circle cx="280" cy="374" r="4"/>
+                        </g>
+                    </svg>
+                    <div class="art-label art-label-top"><span>01</span> SERVICES</div>
+                    <div class="art-label art-label-middle"><span>02</span> EVENTS</div>
+                    <div class="art-label art-label-bottom"><span>03</span> INFRASTRUCTURE</div>
+                    <div class="art-bottom"><span>GO / AWS / DISTRIBUTED SYSTEMS</span><span>EST. 2018</span></div>
                 </div>
-                <div class="portrait-caption">Mahan Adhikari · Kathmandu, Nepal</div>
             </div>
         </section>
 
         <section class="proof-strip" aria-label="Career highlights">
             <div class="proof-inner shell">
-                <div class="proof-intro">A few numbers from<br>my current work.</div>
+                <div class="proof-intro">A few numbers from <br>my current work.</div>
                 <div class="proof-stat"><strong>15<span>k</span></strong><span>remote workers<br>on platform</span></div>
                 <div class="proof-stat"><strong>100<span>+</span></strong><span>clients served<br>by labelling platform</span></div>
                 <div class="proof-stat"><strong>20<span>+</span></strong><span>Go services, plus<br>100+ Lambda functions</span></div>
@@ -202,7 +249,7 @@
         <p>Kathmandu, Nepal · UTC+5:45 <span>© <span id="current-year">2026</span> Mahan Adhikari</span></p>
         <a href="./Files/Mahan_Adhikari_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
     </footer>
-    <script src="./Files/portfolio.js" defer></script>
+    <script src="./Files/portfolio.js?v=2" defer></script>
 </body>
 
 </html>

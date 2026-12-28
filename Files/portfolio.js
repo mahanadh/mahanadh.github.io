@@ -13,7 +13,7 @@ function updateThemeControl() {
     const isDark = root.dataset.theme === "dark";
     themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
     themeToggle.title = `Switch to ${isDark ? "light" : "dark"} theme`;
-    themeColor.content = isDark ? "#1f2420" : "#faf9f6";
+    themeColor.content = isDark ? "#151c26" : "#f5f3ed";
 }
 
 updateThemeControl();
